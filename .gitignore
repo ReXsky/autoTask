@@ -1,0 +1,12 @@
+# 运行时抓取缓存（自动生成）
+cache/
+
+# 每日简报输出（自动生成）
+github-ai-brief-*.md
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
